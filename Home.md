@@ -1,4 +1,4 @@
-# Research
+# Research Notes
 * [[Security]]
 * [[systemd]]
 * [[Clojure]]

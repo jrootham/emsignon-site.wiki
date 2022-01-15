@@ -1,0 +1,1 @@
+Mail is a problem in Wordpress.  We will need to offer a mailing service.

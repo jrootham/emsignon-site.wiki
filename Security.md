@@ -1,4 +1,4 @@
-https://docs.google.com/document/d/1N4aAq3MCuAUG9g_XyTMTIvPBAKrgltQYOz14dmB7wRQ/edit
+[Do-Ming's security discussion ](https://docs.google.com/document/d/1N4aAq3MCuAUG9g_XyTMTIvPBAKrgltQYOz14dmB7wRQ/edit)
 
 * Also note that unlike single e-mail user cases, there are people who couple-share or family-share emails. 
 

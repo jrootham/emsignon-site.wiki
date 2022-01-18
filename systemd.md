@@ -7,5 +7,5 @@ The unix component systemd controls startup and shutdown of long running tasks k
 
 We implement this by writing .service files and symlinking them in /etc/systemd/system
 
-In the Clojure programs we are relying on [jetty](https://purelyfunctional.tv/mini-guide/clojure-web-servers/) to properly handle the various signals, notably SIGTERM.
+In the Clojure programs we are relying on [jetty](https://www.eclipse.org/jetty/) to properly handle the various signals, notably SIGTERM.
  

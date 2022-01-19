@@ -1,0 +1,1 @@
+[nginx location](https://talk.plesk.com/threads/plesk-12-5-nginx-port-forward-to-node-app.337862/)

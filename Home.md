@@ -5,5 +5,7 @@
 * [[Wordpress Mail]]
 * [[Postgres]]
 * [[Plesk]]
+* [[bash]]
+
 
 

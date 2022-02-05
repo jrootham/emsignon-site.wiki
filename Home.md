@@ -6,6 +6,8 @@
 * [[Postgres]]
 * [[Plesk]]
 * [[bash]]
+* [[MySQL]]
+
 
 
 

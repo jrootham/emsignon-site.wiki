@@ -8,6 +8,7 @@
 * [[bash]]
 * [[MySQL]]
 * [[Kotlin]]
+* [[favicons]]
 
 
 
